@@ -53,7 +53,7 @@ docker run --name <container_name> <image_name>
 docker run -p <host_port>:<container_port> --name <container_name> <image_name>
 ```
 
-### Crea un contenedor y correr en segudno plado (detach)
+### Crea un contenedor y correr en segundo plado (detach)
 ```bash
 docker run -d --name <container_name> <image_name>
 ```
